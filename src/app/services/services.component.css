@@ -1,0 +1,116 @@
+.services-container {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  margin-top: 90px; /* Prevent header overlap */
+  background: #f9f9f9;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.services-sidebar {
+  width: 250px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.services-sidebar h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.services-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.services-sidebar ul li {
+  margin-bottom: 12px;
+}
+
+.services-sidebar ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 0.95rem;
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.services-sidebar ul li a:hover {
+  background: #eef4ff;
+  color: #007bff;
+}
+
+.industries-sidebar ul li a.active {
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* content */
+.services-details {
+  background-color: #f9f9f9;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  line-height: 1.7;
+  color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.services-details h3 {
+  font-size: 1.8rem;
+  color: #1e2a38;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.services-details p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* List styling */
+.services-details ul {
+  list-style-type: disc;
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.services-details ul li {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* Optional: highlight key points in list */
+.services-details ul li::marker {
+  color: #ffcc00; /* golden marker */
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .services-details {
+    padding: 20px;
+  }
+
+  .services-details h3 {
+    font-size: 1.5rem;
+  }
+
+  .services-details p,
+  .services-details ul li {
+    font-size: 0.95rem;
+  }
+}

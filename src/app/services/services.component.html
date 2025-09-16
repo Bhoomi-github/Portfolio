@@ -1,0 +1,28 @@
+<div class="services-container">
+    <!-- Sidebar -->
+    <aside class="services-sidebar">
+        <h3>Our Services</h3>
+        <ul>
+            <li><a routerLink="it-consulting" routerLinkActive="active">IT Consulting</a></li>
+            <li><a routerLink="software-development" routerLinkActive="active">Software Development</a></li>
+            <li><a routerLink="web-development" routerLinkActive="active">Web Development</a></li>
+            <li><a routerLink="ui-ux-design" routerLinkActive="active">UI/UX Design</a></li>
+            <li><a routerLink="quality-assurance" routerLinkActive="active">Quality Assurance</a></li>
+            <li><a routerLink="machine-learning-ai-data-science-big-data" routerLinkActive="active">
+                    Machine Learning, AI, Data Science, Big Data
+                </a></li>
+            <li><a routerLink="devops-services" routerLinkActive="active">DevOps Services</a></li>
+            <li><a routerLink="cloud-computing" routerLinkActive="active">Cloud Computing</a></li>
+        </ul>
+    </aside>
+
+    <!-- Content Area -->
+    <section class="services-content">
+        <div class="services-header">
+            <h2>Service Details</h2>
+        </div>
+        <div class="services-details">
+            <router-outlet></router-outlet>
+        </div>
+    </section>
+</div>

@@ -1,0 +1,102 @@
+/* Section Background */
+.blog-section {
+  background-color: #f0f4f8; /* soft light blue-gray */
+  padding: 160px 20px 100px 20px;
+  color: #1e1e2f;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+.blog-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.blog-header h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #0a2d63; /* deep blue */
+}
+
+.blog-header p {
+  font-size: 18px;
+  color: #4a4a4a; /* medium gray */
+}
+
+/* Grid Layout */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Blog Cards */
+.blog-card {
+  background-color: #ffffff; /* pure white */
+  color: #1e1e2f;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Blog Tag */
+.blog-tag {
+  display: inline-block;
+  background-color: #e0f2ff; /* very light blue */
+  color: #0073e6; /* accent blue */
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Card Heading */
+.blog-card h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #0a2d63; /* dark heading */
+}
+
+/* Card Paragraph */
+.blog-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* Read More Link */
+.blog-card a {
+  color: #0073e6; /* blue accent */
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.blog-card a:hover {
+  color: #005bb5; /* darker blue on hover */
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-section {
+    padding: 120px 15px 80px 15px;
+  }
+
+  .blog-header h1 {
+    font-size: 32px;
+  }
+
+  .blog-header p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,113 @@
+/* General Section */
+.about-section,
+.career-section {
+  background-color: #fdfdfd; /* soft cream */
+  padding: 140px 20px 100px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #333333;
+}
+
+/* Section Header */
+.about-header,
+.career-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-header h1,
+.career-header h1 {
+  font-size: 40px;
+  color: #0b5e5e; /* deep teal */
+  margin-bottom: 15px;
+}
+
+.about-header p,
+.career-header p {
+  font-size: 18px;
+  color: #555555;
+}
+
+/* Grid Layout */
+.about-grid,
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.about-card,
+.career-card {
+  background-color: #ffffff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover,
+.career-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Headings */
+.about-card h2,
+.career-card h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #0b5e5e;
+}
+
+/* Card Paragraphs */
+.about-card p,
+.career-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Lists */
+.about-card ul {
+  padding-left: 20px;
+}
+
+.about-card li {
+  margin-bottom: 8px;
+}
+
+/* Buttons / Links */
+.career-card a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff6b6b; /* coral accent */
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.career-card a:hover {
+  background-color: #e05555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-section,
+  .career-section {
+    padding: 120px 15px 80px 15px;
+  }
+
+  .about-header h1,
+  .career-header h1 {
+    font-size: 32px;
+  }
+
+  .about-header p,
+  .career-header p {
+    font-size: 16px;
+  }
+}

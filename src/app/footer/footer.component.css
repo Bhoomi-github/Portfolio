@@ -1,0 +1,107 @@
+/* Footer Base */
+.footer {
+  background-color: #0a2d63; /* rich blue */
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  padding: 50px 100px 20px;
+  box-sizing: border-box;
+}
+
+/* Footer Top Section: layout 3 columns */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Footer Left Section: About Us */
+.footer-left-section h4 {
+  color: #4db5ff; /* light blue for headings */
+  margin-bottom: 15px;
+}
+
+.footer-contact p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.footer-contact i {
+  margin-right: 10px;
+  color: #4db5ff;
+}
+
+.footer-contact a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer Links Section */
+.footer-links h4,
+.footer-posts h4 {
+  color: #4db5ff;
+  margin-bottom: 15px;
+}
+
+.footer-links ul,
+.footer-posts ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-posts li {
+  margin-bottom: 10px;
+}
+
+.footer-links li a,
+.footer-posts li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links li a:hover,
+.footer-posts li a:hover {
+  color: #4db5ff;
+}
+
+.footer-contact-link {
+  color: #4db5ff; /* light blue */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-link:hover {
+  color: #fff; /* white on hover */
+  text-decoration: underline;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom-bar {
+  border-top: 1px solid #4db5ff;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.footer-bottom-bar .social-link a {
+  color: #4db5ff;
+  margin-left: 15px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-bar .social-link a:hover {
+  color: #fff;
+}

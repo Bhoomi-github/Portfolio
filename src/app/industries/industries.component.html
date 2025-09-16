@@ -1,0 +1,31 @@
+<section id="industries">
+    <div class="industries-container">
+        <!-- Sidebar -->
+        <aside class="industries-sidebar">
+            <h3>Industries We Serve</h3>
+            <ul>
+                <li><a routerLink="healthcare" routerLinkActive="active">Healthcare</a></li>
+                <li><a routerLink="finance" routerLinkActive="active">Fintech and Banking</a></li>
+                <li><a routerLink="retail-ecommerce" routerLinkActive="active">Retail & E-Commerce</a></li>
+                <li><a routerLink="education" routerLinkActive="active">Education</a></li>
+                <li><a routerLink="logistics" routerLinkActive="active">Logistics & Transportation</a></li>
+                <li><a routerLink="real-estate" routerLinkActive="active">Real Estate</a></li>
+                <li><a routerLink="manufacturing" routerLinkActive="active">Manufacturing</a></li>
+                <li><a routerLink="travel-hospitality" routerLinkActive="active">Travel & Hospitality</a></li>
+                <li><a routerLink="energy" routerLinkActive="active">Energy & Utilities</a></li>
+                <li><a routerLink="agriculture" routerLinkActive="active">Agriculture</a></li>
+
+            </ul>
+        </aside>
+
+        <!-- Content Area -->
+        <section class="industries-content">
+            <div class="industries-header">
+                <h2>Industry Details</h2>
+            </div>
+            <div class="industries-details">
+                <router-outlet></router-outlet>
+            </div>
+        </section>
+    </div>
+</section>

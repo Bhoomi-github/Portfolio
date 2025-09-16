@@ -1,0 +1,236 @@
+<div class="technology-container">
+
+    <!-- Sidebar -->
+    <aside class="technology-sidebar">
+        <h3>Our Technologies</h3>
+        <ul>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="backend" [class.active]="activeSection === 'backend'"
+                    (click)="setActive('backend')">
+                    Backend
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="frontend" [class.active]="activeSection === 'frontend'"
+                    (click)="setActive('frontend')">
+                    Frontend
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="mobile" [class.active]="activeSection === 'mobile'"
+                    (click)="setActive('mobile')">
+                    Mobile
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="devops" [class.active]="activeSection === 'devops'"
+                    (click)="setActive('devops')">
+                    DevOps
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="cloud-solutions"
+                    [class.active]="activeSection === 'cloud-solutions'" (click)="setActive('cloud-solutions')">
+                    Cloud Solutions
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="mlAiBigData"
+                    [class.active]="activeSection === 'mlAiBigData'" (click)="setActive('mlAiBigData')">
+                    Machine Learning, AI, Data Science, Big Data
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="database" [class.active]="activeSection === 'database'"
+                    (click)="setActive('database')">
+                    Database
+                </a>
+            </li>
+            <li>
+                <a [routerLink]="['/technologies']" fragment="qaAutomation"
+                    [class.active]="activeSection === 'qaAutomation'" (click)="setActive('qaAutomation')">
+                    QA Automation
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Sections -->
+    <div class="technology-section">
+
+        <!-- Backend -->
+        <section *ngIf="activeSection === 'backend'" id="backend">
+            <div class="technology-details">
+                <h2>Backend Development Company</h2>
+                <p>
+                    SoftTeco offers full-cycle backend development services aimed at strengthening your business.
+                    We can help you seamlessly scale while keeping your data secured, and we know how to make your
+                    application work to bring you maximal profit.
+                </p>
+                <h3>Backend Development Services</h3>
+                <ul class="backend-tech-list">
+                    <li><i class="fab fa-java"></i> Java</li>
+                    <li><i class="fab fa-microsoft"></i> .NET / C#</li>
+                    <li><i class="fab fa-python"></i> Python</li>
+                    <li><i class="fab fa-node-js"></i> Node.js</li>
+                    <li><i class="fab fa-php"></i> PHP</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Frontend -->
+        <section *ngIf="activeSection === 'frontend'" id="frontend">
+            <div class="technology-details">
+                <h2>Frontend Development Company</h2>
+                <p>
+                    Being an experienced frontend development company, SoftTeco can help you create memorable user
+                    experiences via a captivating and user-centered frontend. First impression matters – let us create
+                    one for your
+                    clients and augment your software products.
+                </p>
+                <h3>Frontend Development Services</h3>
+                <ul class="frontend-tech-list">
+                    <li><i class="fab fa-angular"></i> Angular</li>
+                    <li><i class="fab fa-angular"></i> AngularJS</li>
+                    <li><i class="fab fa-react"></i> React</li>
+                    <li><i class="fab fa-vuejs"></i> Vue.js</li>
+                    <li><i class="fab fa-ember"></i> Ember.js</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Mobile -->
+        <section *ngIf="activeSection === 'mobile'" id="mobile">
+            <div class="technology-details">
+                <h2>Mobile App Development Company</h2>
+                <p>
+                    Discover new business opportunities with powerful and user-centric mobile apps delivered by one of
+                    the
+                    leading providers in the industry. With 15+ years of experience, SoftTeco offers full-cycle mobile
+                    app
+                    development services for clients of any kind, from seasoned enterprises to aspiring startups.
+                </p>
+                <h3>Mobile App Development Services</h3>
+                <h4>iOS</h4>
+                <ul class="mobile-tech-list">
+                    <li><i class="fab fa-apple"></i> Swift</li>
+                    <li><i class="fab fa-apple"></i> Objective-C</li>
+                </ul>
+                <h4>Android</h4>
+                <ul class="mobile-tech-list">
+                    <li><i class="fab fa-android"></i> Kotlin</li>
+                </ul>
+                <h4>Cross-Platform</h4>
+                <ul class="mobile-tech-list">
+                    <li><i class="fab fa-react"></i> React Native</li>
+                    <li><i class="fas fa-mobile-alt"></i> Flutter</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- DevOps -->
+        <section *ngIf="activeSection === 'devops'" id="devops">
+            <div class="technology-details">
+                <h2>DevOps Services</h2>
+                <p>
+                    Accelerate your software delivery and ensure continuous integration and deployment with SoftTeco’s
+                    DevOps services. We help organizations optimize their development lifecycle, automate processes,
+                    and achieve faster, more reliable releases.
+                </p>
+                <h3>DevOps Service Details</h3>
+                <ul class="devops-tech-list">
+                    <li><i class="fab fa-jenkins"></i> Jenkins</li>
+                    <li><i class="fab fa-docker"></i> Docker</li>
+                    <li><i class="fas fa-server"></i> Kubernetes</li>
+                    <li><i class="fab fa-aws"></i> AWS DevOps</li>
+                    <li><i class="fab fa-git-alt"></i> Git/GitHub Actions</li>
+                    <li><i class="fab fa-microsoft"></i> Azure DevOps</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Cloud Solutions -->
+        <section *ngIf="activeSection === 'cloud-solutions'" id="cloud-solutions">
+            <div class="technology-details">
+                <h2>Cloud Consulting Services</h2>
+                <p>
+                    Tap into endless cloud possibilities and reimagine the way your organization functions with
+                    SoftTeco’s
+                    cloud consulting services. From migration to full app development, we will support you at every step
+                    of your digital transformation journey.
+                </p>
+                <h3>Cloud Consulting Service Details</h3>
+                <ul class="cloud-tech-list">
+                    <li><i class="fab fa-aws"></i> AWS</li>
+                    <li><i class="fab fa-microsoft"></i> Azure</li>
+                    <li><i class="fas fa-server"></i> DigitalOcean</li>
+                    <li><i class="fab fa-google"></i> Google Cloud</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ML / AI / Big Data -->
+        <section *ngIf="activeSection === 'mlAiBigData'" id="mlAiBigData">
+            <div class="technology-details">
+                <h2>Machine Learning, AI, Data Science & Big Data Services</h2>
+                <p>
+                    Harness the power of data and artificial intelligence to make smarter decisions, automate processes,
+                    and unlock new business opportunities. SoftTeco delivers end-to-end ML, AI, Data Science, and Big
+                    Data
+                    solutions tailored to your organization’s needs.
+                </p>
+                <h3>Service Details</h3>
+                <ul class="ml-ai-tech-list">
+                    <li><i class="fab fa-python"></i> Python / ML Libraries (TensorFlow, PyTorch, scikit-learn)</li>
+                    <li><i class="fas fa-brain"></i> Artificial Intelligence Solutions</li>
+                    <li><i class="fas fa-database"></i> Big Data Platforms (Hadoop, Spark)</li>
+                    <li><i class="fas fa-chart-line"></i> Data Analytics & Visualization</li>
+                    <li><i class="fas fa-robot"></i> Predictive Modeling & Automation</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Database -->
+        <section *ngIf="activeSection === 'database'" id="database">
+            <div class="technology-details">
+                <h2>Database Development & Management Services</h2>
+                <p>
+                    SoftTeco provides robust database development and management solutions to help your organization
+                    efficiently store, manage, and analyze data. From relational to NoSQL databases, we ensure your
+                    data is secure, scalable, and optimized for performance.
+                </p>
+                <h3>Database Service Details</h3>
+                <ul class="database-tech-list">
+                    <li><i class="fas fa-database"></i> MySQL</li>
+                    <li><i class="fas fa-database"></i> PostgreSQL</li>
+                    <li><i class="fas fa-database"></i> MongoDB</li>
+                    <li><i class="fas fa-database"></i> Oracle Database</li>
+                    <li><i class="fas fa-database"></i> Microsoft SQL Server</li>
+                    <li><i class="fas fa-cloud"></i> Cloud Databases (AWS RDS, Google Cloud SQL, Azure SQL)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- QA Automation -->
+        <section *ngIf="activeSection === 'qaAutomation'" id="qaAutomation">
+            <div class="technology-details">
+                <h2>QA Automation Services</h2>
+                <p>
+                    Ensure the highest quality for your software products with SoftTeco’s QA automation services.
+                    We help organizations implement automated testing frameworks to accelerate release cycles, reduce
+                    manual effort, and catch defects early in the development process.
+                </p>
+                <h3>QA Automation Service Details</h3>
+                <ul class="qa-tech-list">
+                    <li><i class="fas fa-robot"></i> Selenium</li>
+                    <li><i class="fas fa-robot"></i> Cypress</li>
+                    <li><i class="fas fa-robot"></i> Appium</li>
+                    <li><i class="fas fa-robot"></i> JMeter</li>
+                    <li><i class="fas fa-robot"></i> TestNG / JUnit</li>
+                    <li><i class="fas fa-robot"></i> QA Framework Implementation</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+</div>

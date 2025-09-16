@@ -1,0 +1,130 @@
+/* Section spacing */
+.contact-section {
+  padding-top: 120px; /* reduced top spacing for better view */
+  padding-bottom: 80px;
+  background: #f9f9f9;
+}
+
+/* Centered container */
+.contact-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 50px 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.contact-container h1 {
+  font-size: 36px;
+  color: #0a2d63;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.contact-container p {
+  color: #4a4a4a;
+  font-size: 17px;
+  margin-bottom: 40px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* Form fields */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* slightly smaller gap for tighter alignment */
+}
+
+input,
+textarea {
+  padding: 14px 18px; /* uniform padding */
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box; /* ensures padding does not exceed width */
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0a2d63;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+/* Privacy checkbox */
+.privacy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0;
+}
+
+.privacy input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.privacy label {
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  line-height: 1.4;
+}
+
+.privacy a {
+  color: #0a2d63;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.privacy a:hover {
+  color: #004080;
+  text-decoration: underline;
+}
+
+/* Submit button */
+button {
+  padding: 16px 24px;
+  background-color: #0a2d63;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #004080;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 40px 20px;
+  }
+
+  .contact-container h1 {
+    font-size: 28px;
+  }
+
+  .contact-container p {
+    font-size: 15px;
+  }
+
+  form {
+    gap: 15px;
+  }
+}

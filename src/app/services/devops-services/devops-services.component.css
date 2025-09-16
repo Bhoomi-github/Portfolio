@@ -1,0 +1,64 @@
+/* Container styling */
+.devops-services-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background: linear-gradient(
+    135deg,
+    #e0f7ff,
+    #ffffff
+  ); /* light blue gradient */
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Headings */
+.devops-services-section h3 {
+  font-size: 30px;
+  color: #0277bd; /* bright blue */
+  margin-bottom: 15px;
+  border-left: 6px solid #00b0ff; /* lighter blue accent */
+  padding-left: 12px;
+  text-shadow: 1px 1px 2px #e0f7ff;
+}
+
+/* Paragraphs */
+.devops-services-section p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* Lists */
+.devops-services-section ul {
+  list-style: none; /* remove default bullets */
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.devops-services-section ul li {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 30px;
+  font-weight: 500;
+}
+
+/* Custom blue bullet */
+.devops-services-section ul li::before {
+  content: "✔"; /* checkmark symbol */
+  color: #00b0ff; /* bright blue */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 18px;
+}
+
+/* Emphasize final note */
+.devops-services-section p:last-of-type {
+  font-style: italic;
+  color: #01579b; /* darker blue */
+}
